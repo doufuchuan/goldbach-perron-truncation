@@ -21,6 +21,8 @@ theorem frozen_perron_task : (by
   exact PerronWindow.perron_rectangle_error
 ```
 
+> 代码块中的 `…` 为省略号，完整原文见 [`desk/frozen-statement.txt`](desk/frozen-statement.txt)；`PerronFinal.lean` 末尾使用的是**逐字原文**，编译通过即证明两边命题等价。
+
 取 $C = 12$。单频估计为
 $$\Bigl|\frac{1}{2\pi}\int_{-T}^{T}\frac{e^{(\sigma+it)a}}{\sigma+it}dt-\mathbf 1_{Y>1}\Bigr|<\frac{1}{2\pi}\Bigl(\frac{2e^{\sigma a}}{|a|\,T}+\varepsilon\Bigr),\qquad a=\log Y .$$
 
