@@ -9,7 +9,7 @@ Lean 4 / Mathlib 形式化：**加权 Perron 矩形截断误差**，即 Goldbach
 
 * 研究台入口：<https://www.movan.tech/goldbach/>
 * 冻结命题原文：[`desk/frozen-statement.txt`](desk/frozen-statement.txt)
-* 数学报告：[`PAPER.md`](PAPER.md)
+* 数学报告（中英双语全文）：[`PAPER.md`](PAPER.md) 索引 · [`PAPER.zh.md`](PAPER.zh.md) 中文 · [`PAPER.en.md`](PAPER.en.md) English
 
 ## 结论
 
@@ -56,7 +56,9 @@ split/
 desk/
   frozen-statement.txt    台方冻结命题原文
   brief.txt               台方题面说明（zh/en）
-PAPER.md                  数学报告
+PAPER.md                  论文索引（双语摘要 + 元数据）
+PAPER.zh.md               中文全文
+PAPER.en.md               English full text
 VERIFY.md                 验证与复现说明
 ```
 
